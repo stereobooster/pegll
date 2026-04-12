@@ -1,0 +1,22 @@
+{
+  "name": "demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@beoe/pan-zoom": "^0.0.3",
+    "@hpcc-js/wasm-graphviz": "^1.6.0",
+    "pegll": "workspace:*",
+    "svgo": "^3.3.2"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0"
+  }
+}

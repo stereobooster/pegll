@@ -1,0 +1,31 @@
+{
+  "name": "pegll",
+  "version": "0.1.0",
+  "description": "PEGLL parser - Parsing Expression Grammar with Generalized LL",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist",
+    "fmt": "oxfmt --write src/ tests/",
+    "fmt:check": "oxfmt src/ tests/",
+    "lint": "oxlint src/",
+    "typecheck": "tsgo --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.4",
+    "tsup": "^8.5.1",
+    "vitest": "^4.1.4"
+  }
+}

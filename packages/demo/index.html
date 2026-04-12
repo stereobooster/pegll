@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PEGLL Demo</title>
+  </head>
+  <body>
+    <div class="app">
+      <div class="left-panel">
+        <h1>PEGLL Demo</h1>
+        <div>
+          <label for="grammar">Grammar</label>
+          <textarea id="grammar" rows="10">
+Expr    <- Sum
+Sum     <- Product '+' Sum / Product '-' Sum / Product
+Product <- Atom '*' Product / Atom '/' Product / Atom
+Atom    <- '(' Expr ')' / [0-9]+</textarea
+          >
+        </div>
+        <div>
+          <label for="input">Input</label>
+          <textarea id="input" rows="3">1+2*3</textarea>
+        </div>
+        <div class="options">
+          <label
+            ><input type="checkbox" id="simplify" checked /> Simplify
+            tree</label
+          >
+          <label
+            ><input type="checkbox" id="positions" /> Show positions</label
+          >
+        </div>
+        <div class="button-row">
+          <button id="parse-btn">Parse</button>
+          <button id="download-btn" class="secondary" disabled>
+            Download SVG
+          </button>
+        </div>
+        <div id="error" class="error" hidden></div>
+      </div>
+      <div class="right-panel">
+        <figure id="graph" class="beoe graph-container"></figure>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
