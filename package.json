@@ -17,11 +17,13 @@
     "fmt": "oxfmt --write src/ tests/",
     "fmt:check": "oxfmt src/ tests/",
     "lint": "oxlint src/",
+    "typecheck": "tsgo --noEmit",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "test:watch": "vitest"
   },
   "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260412.1",
     "@vitest/coverage-v8": "^4.1.4",
     "oxfmt": "^0.44.0",
     "oxlint": "^1.59.0",
