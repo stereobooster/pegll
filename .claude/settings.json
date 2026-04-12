@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path' | { read -r f; case \"$f\" in *.ts|*.js|*.md|*.json) npx oxfmt --write \"$f\" 2>/dev/null;; esac; } || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
