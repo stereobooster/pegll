@@ -17,7 +17,7 @@
     "@typescript/native-preview": "^7.0.0-dev.20260412.1",
     "oxfmt": "^0.44.0",
     "oxlint": "^1.59.0",
-    "turbo": "^2.5.0",
+    "turbo": "^2.9.14",
     "typescript": "^6.0.2"
   },
   "packageManager": "pnpm@10.28.0",
