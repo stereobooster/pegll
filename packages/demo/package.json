@@ -14,7 +14,7 @@
     "@beoe/pan-zoom": "^0.0.3",
     "@hpcc-js/wasm-graphviz": "^1.6.0",
     "pegll": "workspace:*",
-    "svgo": "^3.3.2"
+    "svgo": "^3.3.4"
   },
   "devDependencies": {
     "vite": "^6.3.0"
